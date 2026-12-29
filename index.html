@@ -67,6 +67,13 @@
             font-family: 'Geist', sans-serif;
         }
 
+        a.btn-primary,
+        a.btn-secondary {
+            display: inline-block;
+            text-align: center;
+            text-decoration: none;
+        }
+
         .btn-primary:hover {
             opacity: 0.9;
             transform: translateY(-2px);
@@ -432,7 +439,7 @@
                 </div>
 
                 <!-- CTA Button -->
-                <button class="btn-primary" style="display: none;">Book a Strategy Call</button>
+                <a href="mailto:hello@artemi.studio?subject=Strategy%20call%20request" class="btn-primary" style="display: none;">Book a Strategy Call</a>
             </div>
         </div>
     </nav>
@@ -445,8 +452,8 @@
             Artemi builds AI-powered content systems for B2B companies. We don't do retainers. Instead, we build engines that compound. Content ranks higher, funnels convert faster, and output scales without adding headcount.
         </p>
         <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-            <button class="btn-primary">Get Started</button>
-            <button class="btn-secondary">Watch Demo</button>
+            <a href="#pricing" class="btn-primary">Get Started</a>
+            <a href="#how-it-works" class="btn-secondary">See How It Works</a>
         </div>
     </section>
 
@@ -618,8 +625,8 @@
 ✓ Real-time performance dashboard access</div>
 
                 <div style="display: flex; flex-direction: column; gap: 16px; margin-bottom: 24px;">
-                    <button class="btn-primary" style="width: 100%;">Get Started</button>
-                    <button class="btn-secondary" style="width: 100%;">Schedule Audit</button>
+                    <a href="mailto:hello@artemi.studio?subject=Get%20started%20with%20Artemi" class="btn-primary" style="width: 100%;">Get Started</a>
+                    <a href="mailto:hello@artemi.studio?subject=Free%20audit%20request" class="btn-secondary" style="width: 100%;">Schedule Audit</a>
                 </div>
 
                 <p class="pricing-guarantee">No long-term contract. Month-to-month with 30-day notice.</p>
@@ -703,7 +710,7 @@
                 <p style="color: var(--foreground-secondary); font-size: 18px; line-height: 1.6; margin-bottom: 32px;">
                     Book a free 30-minute audit. We'll map your search intent gaps, identify funnel leaks, and show you exactly what to fix first. No pitch — just diagnosis.
                 </p>
-                <button id="contact" class="btn-primary" style="margin-bottom: 24px;">Book Your Free Audit</button>
+                <a id="contact" href="mailto:hello@artemi.studio?subject=Free%20audit%20request" class="btn-primary" style="margin-bottom: 24px;">Book Your Free Audit</a>
                 <p style="color: var(--foreground-tertiary); font-size: 14px;">Join 40+ B2B companies already scaling their content systems.</p>
             </div>
         </div>
@@ -728,7 +735,7 @@
                 <a href="#" class="footer-link">About</a>
                 <a href="#" class="footer-link">Blog</a>
                 <a href="#" class="footer-link">Careers</a>
-                <a href="#" class="footer-link">Contact</a>
+                <a href="mailto:hello@artemi.studio" class="footer-link">Contact</a>
             </div>
             <div class="footer-section">
                 <h3 style="color: var(--foreground-primary);">Legal</h3>
